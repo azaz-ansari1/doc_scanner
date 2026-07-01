@@ -1,0 +1,12 @@
+flutter_native_splash:
+  color: "#2563EB"
+  image: assets/images/splash_logo.png
+  android_12:
+    color: "#2563EB"
+    image: assets/images/splash_logo.png
+  android:
+    enable_edge_to_edge: true
+    fullscreen: true
+  ios:
+    enable_edge_to_edge: true
+    fullscreen: true

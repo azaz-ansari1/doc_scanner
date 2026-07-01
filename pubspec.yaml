@@ -1,0 +1,102 @@
+name: doc_scanner
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.12.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # =========================
+  # State Management
+  # =========================
+  flutter_riverpod: ^3.3.2
+
+  # =========================
+  # Navigation
+  # =========================
+  go_router: ^17.3.0
+
+  # =========================
+  # Local Storage
+  # =========================
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # =========================
+  # Camera & Scanner
+  # =========================
+  camera: ^0.12.0+1
+  cunning_document_scanner: ^2.3.0
+
+  # =========================
+  # Image Processing
+  # =========================
+  image: ^4.9.1
+  tflite_flutter: ^0.11.0
+
+  # =========================
+  # PDF
+  # =========================
+  pdf: ^3.13.0
+  printing: ^5.15.0
+
+  # =========================
+  # File Picker
+  # =========================
+  file_picker: ^11.0.2
+
+  # =========================
+  # QR & Barcode
+  # =========================
+  mobile_scanner: ^7.2.0
+
+  # =========================
+  # Permissions
+  # =========================
+  permission_handler: ^12.0.3
+
+  # =========================
+  # Local File System
+  # =========================
+  path_provider: ^2.1.0
+  path: ^1.9.1
+
+  # =========================
+  # Sharing
+  # =========================
+  share_plus: any
+
+  # =========================
+  # Utilities
+  # =========================
+  uuid: ^4.5.3
+  intl: ^0.20.3
+
+  # =========================
+  # App Information
+  # =========================
+  package_info_plus: any
+  device_info_plus: any
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.6
+  hive_generator: ^2.0.1
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.6
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/models/
+
+dependency_overrides:
+  analyzer: ^6.4.1
